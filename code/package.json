@@ -1,0 +1,25 @@
+{
+  "name": "lds-conference-topics",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "依關鍵字抓取總會大會主題頁，解析出指定大會場次的演講清單",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "keywords": "node src/fetch-keywords.ts",
+    "start": "node src/fetch-topics.ts",
+    "labels": "node src/label-talks.ts",
+    "excel": "node src/export-excel.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,30 @@
+# 相依套件
+node_modules/
+
+# macOS
+.DS_Store
+
+# 環境變數 / 機密
+.env
+.env.*
+!.env.example
+
+# 記錄檔
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Excel 開啟時產生的暫存鎖定檔
+~$*.xlsx
+
+# 編輯器
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# 產出資料（可由 npm run start / labels / excel 重新產生）
+# 若不想把結果納入版控，取消下一行的註解
+code/output/
